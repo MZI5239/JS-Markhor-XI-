@@ -1,11 +1,33 @@
 // Pre-populated Sample Players
 const initialPlayers = [
-    { id: 1, name: "Babar Azam", role: "Batsman", number: 56, photo: "", isSelected: true },
-    { id: 2, name: "Shaheen Afridi", role: "Bowler", number: 10, photo: "", isSelected: true },
-    { id: 3, name: "Mohammad Rizwan", role: "Wicketkeeper", number: 16, photo: "", isSelected: true },
-    { id: 4, name: "Shadab Khan", role: "All-rounder", number: 7, photo: "", isSelected: true },
-    { id: 5, name: "Fakhar Zaman", role: "Batsman", number: 39, photo: "", isSelected: false },
-    { id: 6, name: "Haris Rauf", role: "Bowler", number: 97, photo: "", isSelected: false }
+    { id: 1, name: "Shahid Khan", role: "All-rounder", number: 313, photo: "", isSelected: false },
+    { id: 2, name: "Muhammad shahwaiz riaz", role: "All-rounder", number: 63, photo: "", isSelected: false },
+    { id: 3, name: "AHTASHAM ABIDI", role: "All-rounder", number: 512, photo: "", isSelected: false },
+    { id: 4, name: "DR MUHAMMAD YASIN", role: "All-rounder", number: 11, photo: "", isSelected: false },
+    { id: 5, name: "Zeeshan Ali", role: "All-rounder", number: 17, photo: "", isSelected: false },
+    { id: 6, name: "W Abbasi", role: "All-rounder", number: "01", photo: "", isSelected: false },
+    { id: 7, name: "Malik IFTIKHAR saeed", role: "All-rounder", number: 33, photo: "", isSelected: false },
+    { id: 8, name: "Jehanzeb Tanoli", role: "All-rounder", number: 10, photo: "", isSelected: false },
+    { id: 9, name: "Usman Ali", role: "All-rounder", number: "05", photo: "", isSelected: false },
+    { id: 10, name: "Gulfam Akhtar", role: "All-rounder", number: "09", photo: "", isSelected: false },
+    { id: 11, name: "Malik Abdullah Nawaz", role: "All-rounder", number: 12, photo: "", isSelected: false },
+    { id: 12, name: "Maryam", role: "All-rounder", number: 73, photo: "", isSelected: false },
+    { id: 13, name: "Hamna", role: "All-rounder", number: 76, photo: "", isSelected: false },
+    { id: 14, name: "YASIN", role: "All-rounder", number: 67, photo: "", isSelected: false },
+    { id: 15, name: "Adeel", role: "All-rounder", number: 33, photo: "", isSelected: false },
+    { id: 16, name: "Zaigham Abbas", role: "All-rounder", number: 99, photo: "", isSelected: false },
+    { id: 17, name: "Taimoor Hassan", role: "All-rounder", number: 33, photo: "", isSelected: false },
+    { id: 18, name: "Muhammad Zain Imran", role: "All-rounder", number: 56, photo: "", isSelected: false },
+    { id: 19, name: "Muhammad Bilal Aziz", role: "All-rounder", number: 8, photo: "", isSelected: false },
+    { id: 20, name: "Muhammad kumail Raza", role: "All-rounder", number: 5, photo: "", isSelected: false },
+    { id: 21, name: "Siraj Munir", role: "All-rounder", number: "07", photo: "", isSelected: false },
+    { id: 22, name: "Muhammad", role: "All-rounder", number: 4, photo: "", isSelected: false },
+    { id: 23, name: "Muhammad Salar", role: "All-rounder", number: 5, photo: "", isSelected: false },
+    { id: 24, name: "Bilal Akhtar", role: "All-rounder", number: 14, photo: "", isSelected: false },
+    { id: 25, name: "Ali Bilal", role: "All-rounder", number: 7, photo: "", isSelected: false },
+    { id: 26, name: "Sohail Zafar", role: "All-rounder", number: "00", photo: "", isSelected: false },
+    { id: 27, name: "Zeeshan Javed", role: "All-rounder", number: 12, photo: "", isSelected: false },
+    { id: 28, name: "Tehzeeb Malik", role: "All-rounder", number: 18, photo: "", isSelected: false }
 ];
 
 // Initialize State

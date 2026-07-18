@@ -910,14 +910,24 @@ footer {
 }
 
 @media (max-width: 500px) {
+    .squad-grid,
+    .players-list {
+        grid-template-columns: 1fr;
+    }
+
     .list-item {
         align-items: flex-start;
     }
+
     .list-actions {
         width: 100%;
         justify-content: flex-end;
         padding-top: 10px;
         margin-left: 75px; /* avatar width + gap */
+    }
+    
+    .match-title-input {
+        font-size: 1.8rem;
     }
 }
 
@@ -928,5 +938,13 @@ footer {
 
     .hero h1 {
         font-size: 2.2rem;
+    }
+    
+    .section {
+        padding: 40px 0;
+    }
+
+    .player-img {
+        height: 200px;
     }
 }
