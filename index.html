@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Markhor XI | Official Team Page</title>
+    <meta name="description" content="Official website of JS Markhor XI cricket team. Meet the squad, view our stats, and get in touch.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-shield">M</div>
+                <span>JS MARKHOR XI</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#squad">Squad</a></li>
+                <li><a href="#players">Players</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="animate-fade-up">JS Markhor XI</h1>
+            <p class="tagline animate-fade-up delay-1">Forged in Passion, Driven by Victory</p>
+            <a href="#squad" class="btn btn-primary animate-fade-up delay-2">Meet the Squad</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Story</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>JS Markhor XI was founded with a single mission: to play a fearless brand of cricket while upholding the spirit of the game. Named after the majestic Markhor, we embody resilience, agility, and dominance on the field.</p>
+                    <p>Over the years, we have built a diverse roster of talented individuals who bring their unique strengths to the pitch. From explosive top-order batsmen to unplayable pace bowlers, our squad is a perfect blend of youth and experience.</p>
+                </div>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <i class="fas fa-trophy stat-icon"></i>
+                        <h3>24</h3>
+                        <p>Matches Won</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-calendar-alt stat-icon"></i>
+                        <h3>2021</h3>
+                        <p>Founded Year</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-map-marker-alt stat-icon"></i>
+                        <h3>Gaddafi Stadium</h3>
+                        <p>Home Ground</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-medal stat-icon"></i>
+                        <h3>3</h3>
+                        <p>Championships</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Squad Section -->
+    <section id="squad" class="section bg-dark">
+        <div class="container">
+            <div class="section-header">
+                <h2>The Squad</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="squad-actions">
+                <button id="addPlayerBtn" class="btn btn-outline"><i class="fas fa-plus"></i> Add Player</button>
+            </div>
+            <div class="squad-grid" id="squadGrid">
+                <!-- Players will be rendered here by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Players View Section (Filterable) -->
+    <section id="players" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Player Roster</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="filter-controls">
+                <button class="filter-btn active" data-filter="All">All</button>
+                <button class="filter-btn" data-filter="Batsman">Batsmen</button>
+                <button class="filter-btn" data-filter="Bowler">Bowlers</button>
+                <button class="filter-btn" data-filter="All-rounder">All-rounders</button>
+                <button class="filter-btn" data-filter="Wicketkeeper">Wicketkeepers</button>
+            </div>
+            <div class="players-list" id="playersList">
+                <!-- Filtered players rendered by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>Get in Touch</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <p>Interested in friendly matches, sponsorships, or joining the team? Drop us a line.</p>
+                    <ul class="info-list">
+                        <li><i class="fas fa-envelope"></i> contact@jsmarkhorxi.com</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-location-dot"></i> Lahore, Pakistan</li>
+                    </ul>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form-container">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" required placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" required placeholder="john@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="4" required placeholder="How can we help you?"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Send Message</button>
+                        <div id="formSuccess" class="form-success hidden">Message sent successfully!</div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <div class="logo-shield">M</div>
+                <h3>JS Markhor XI</h3>
+            </div>
+            <p>&copy; <span id="year"></span> JS Markhor XI. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Add Player Modal -->
+    <div class="modal" id="playerModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Add New Player</h2>
+            <form id="addPlayerForm">
+                <div class="form-group">
+                    <label for="playerName">Player Name *</label>
+                    <input type="text" id="playerName" required>
+                </div>
+                <div class="form-group">
+                    <label for="playerRole">Role *</label>
+                    <select id="playerRole" required>
+                        <option value="">Select Role</option>
+                        <option value="Batsman">Batsman</option>
+                        <option value="Bowler">Bowler</option>
+                        <option value="All-rounder">All-rounder</option>
+                        <option value="Wicketkeeper">Wicketkeeper</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="playerNumber">Jersey Number</label>
+                    <input type="number" id="playerNumber" min="0" max="999">
+                </div>
+                <div class="form-group">
+                    <label for="playerPhoto">Photo URL (Optional)</label>
+                    <input type="url" id="playerPhoto" placeholder="https://example.com/photo.jpg">
+                </div>
+                <button type="submit" class="btn btn-primary w-100">Save Player</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
