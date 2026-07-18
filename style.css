@@ -538,8 +538,9 @@ ul {
 
 .players-list {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
     gap: 25px;
+    align-items: stretch;
 }
 
 .list-item {
@@ -553,6 +554,8 @@ ul {
     transition: var(--transition);
     animation: fadeIn 0.4s ease;
     border-left: 4px solid transparent;
+    height: 100%;
+    flex-wrap: wrap;
 }
 
 .list-item.selected {
@@ -580,8 +583,9 @@ ul {
 
 .list-actions {
     display: flex;
-    gap: 10px;
+    gap: 12px;
     align-items: center;
+    flex-shrink: 0;
 }
 
 .btn-toggle-select {
@@ -627,6 +631,7 @@ ul {
 .list-avatar {
     width: 60px;
     height: 60px;
+    flex-shrink: 0;
     border-radius: 50%;
     background-color: var(--primary-light);
     color: var(--white);
@@ -644,15 +649,27 @@ ul {
     object-fit: cover;
 }
 
+.list-info {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+
 .list-info h4 {
-    margin-bottom: 3px;
+    margin-bottom: 2px;
     color: var(--primary);
+    font-size: 1.1rem;
+    font-weight: 700;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 
 .list-info p {
-    font-size: 0.85rem;
+    font-size: 0.9rem;
     color: var(--gray);
-    font-weight: 600;
+    font-weight: 500;
 }
 
 /* Contact Section */
@@ -889,6 +906,18 @@ footer {
 
     .section {
         padding: 60px 0;
+    }
+}
+
+@media (max-width: 500px) {
+    .list-item {
+        align-items: flex-start;
+    }
+    .list-actions {
+        width: 100%;
+        justify-content: flex-end;
+        padding-top: 10px;
+        margin-left: 75px; /* avatar width + gap */
     }
 }
 

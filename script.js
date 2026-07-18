@@ -237,9 +237,9 @@ function renderPlayersList(filter) {
 
         item.innerHTML = `
             <div class="list-avatar">${avatarHtml}</div>
-            <div class="list-info" style="flex-grow: 1;">
-                <h4>${player.name} <span style="color:var(--gray); font-size:0.8rem; font-weight:normal;">#${player.number}</span></h4>
-                <p>${player.role}</p>
+            <div class="list-info">
+                <h4>${player.name}</h4>
+                <p>#${player.number} &middot; ${player.role}</p>
             </div>
             <div class="list-actions">
                 <button class="btn-toggle-select ${player.isSelected ? 'active' : ''}" onclick="toggleSelection(${player.id})">
